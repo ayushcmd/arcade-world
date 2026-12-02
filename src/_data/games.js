@@ -63340,5 +63340,36 @@ module.exports = [
             "checkedDate": "2026-09-19"
         }
     },
-    ...require('./open-source-web-games')
+    {
+        "id": 3054,
+        "slug": "checkersclub",
+        "name": "CheckersClub",
+        "category": "strategy",
+        "tagline": "Play four draughts variants against people or computer opponents in the browser.",
+        "about": "CheckersClub is a browser-based draughts platform for American checkers, Spanish draughts, Brazilian draughts and international 10x10 play. Visitors can start casual games without creating an account, practise against computer opponents, solve tactical puzzles or register for rated multiplayer games. Each named variant keeps its own board size and movement rules instead of presenting every form of draughts as one ruleset.",
+        "howToPlay": "Open the lobby and choose American, Spanish, Brazilian or international draughts. Start a casual match, join rated matchmaking with an account, invite another player or practise against a computer opponent. Legal destinations are shown on the board, and mandatory captures follow the selected variant.",
+        "keyFeatures": [
+            "American, Spanish, Brazilian and international 10x10 draughts",
+            "Casual and rated online multiplayer",
+            "Computer opponents and tactical puzzles",
+            "Browser play on desktop and mobile",
+            "English, Spanish, Portuguese and Italian interfaces"
+        ],
+        "screenshots": [],
+        "sourceName": "CheckersClub",
+        "sourceUrl": "https://checkersclub.com/",
+        "licence": "NOASSERTION",
+        "licenceStatus": "noassertion",
+        "sourceKey": "url:checkersclub.com/",
+        "tags": [
+            "board-game",
+            "turn-based",
+            "multiplayer",
+            "skill-based",
+            "classic"
+        ],
+        "addedDate": "2026-12-01",
+        "releaseDate": "unknown",
+        "featured": false
+    },    ...require('./open-source-web-games')
 ];
